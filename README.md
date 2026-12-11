@@ -2,7 +2,7 @@
 
 A board paper advising a fictional Irish lender whether, and on what conditions, it can launch two AI tools built on Google Cloud's Vertex AI platform. It tests Google's own contract terms and security framework against the EU AI Act and the GDPR, and sets out what Google covers and what remains the lender's responsibility.
 
-**[Read the full paper](Larkfield_Credit_Vertex_AI_Governance_Gap_Analysis.pdf)** (PDF, 11 pages)
+**[Read the full paper](Larkfield_Credit_Vertex_AI_Governance_Gap_Analysis.pdf)** (PDF, 10 pages)
 
 ## The scenario
 
