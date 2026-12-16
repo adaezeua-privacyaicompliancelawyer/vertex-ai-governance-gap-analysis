@@ -4,6 +4,8 @@ A board paper advising a fictional Irish lender whether, and on what conditions,
 
 **[Read the full paper](Larkfield_Credit_Vertex_AI_Governance_Gap_Analysis.pdf)** (PDF, 10 pages)
 
+I'm happy to take anyone through the paper, particularly why the lender ends up as the provider of its own credit tool. [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
+
 ## The scenario
 
 Larkfield Credit DAC is a fictional consumer lender in Dublin, regulated by the Central Bank of Ireland. It plans to launch two tools in Q2 2027, using Google's Gemini models hosted in the EU:
@@ -13,13 +15,17 @@ Larkfield Credit DAC is a fictional consumer lender in Dublin, regulated by the 
 
 The Board asks three questions: can these tools launch in Q2 2027, what must be true first, and what does Google take care of versus what remains Larkfield's responsibility?
 
-## Main findings
+## What the paper finds
 
-- **Ask Lark can launch with conditions.** It carries transparency duties under Article 50 of the AI Act, provided it does not give personalised eligibility answers.
-- **Underwriter Assist is a high-risk AI system** under Annex III, point 5(b) of the AI Act (credit scoring), and Larkfield is legally its provider, not just its user. On current plans, the Q2 2027 date is at risk.
-- **Google's terms are sound, but most protections are settings the customer must turn on.** The liability cap, the subprocessor objection remedy and prompt logging under the standard online terms all need practical answers.
-- **The serious gaps sit with the lender:** sensitive data in bank statements (GDPR Article 9), lawful and unbiased training data, human oversight that survives the CJEU's *SCHUFA* ruling, protection against manipulated documents, and independent validation.
-- **The high-risk rules apply from 2 December 2027.** Launching earlier may defer them, but the paper recommends building to the high-risk standard from the start.
+Ask Lark can launch, with conditions. It has transparency duties under Article 50 of the AI Act and must not give personalised answers about eligibility.
+
+Underwriter Assist is different. It is a high-risk system under Annex III, point 5(b), and Larkfield is legally its provider, not just a user of Google's product. On current plans, the Q2 2027 date is at risk.
+
+Google's terms are sound, but most of the protection depends on settings the customer has to switch on. The liability cap, the remedy for subprocessor changes and prompt logging under the standard online terms still need practical answers.
+
+The serious gaps are Larkfield's own: sensitive data in bank statements (GDPR Article 9), lawful and tested training data, human oversight that would survive *SCHUFA*, protection against doctored documents, and independent validation.
+
+The high-risk rules apply from 2 December 2027. Launching before then may defer them, but the paper recommends building to the high-risk standard anyway.
 
 ## What the paper contains
 
@@ -60,14 +66,14 @@ The Board asks three questions: can these tools launch in Q2 2027, what must be 
 
 ## Limits
 
-Larkfield Credit is fictional. The law and Google's terms reflect the position as of December 2026 and will change. This is a portfolio case study, not legal advice. I used AI tools for research and drafting support; the analysis, judgements and final text are my own.
+Larkfield Credit is fictional. The law and Google's terms reflect the position as of December 2026 and will change. This is a portfolio case study, not legal advice.
 
 ## Credits
 
 With thanks to [Abiodun Oyetomi](https://github.com/Oyetomi), agentic systems and product engineer, for the document's design and technical review.
 
-## Let's talk
+## Questions
 
-Questions, challenges or a different reading of the law? I'd enjoy walking you through the analysis on a call. Reach out on [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
+If you advise lenders on AI and read any of this differently, I'd be glad to hear from you on [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
 
 Adaeze Udebuana, Barrister-at-Law (Nigeria), CIPP/E, AIGP
